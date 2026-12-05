@@ -1,6 +1,6 @@
 {
   "source": "Tianchi official public competition listing",
-  "generatedAt": "2026-12-04T02:28:01.522149Z",
+  "generatedAt": "2026-12-05T09:41:36.373377Z",
   "timeZone": "Asia/Shanghai",
   "deadlineKind": "race_end_timestamp",
   "awardFilterVersion": 1,
@@ -28,8 +28,8 @@
       "slug": "532537",
       "title": "第二届国际工程智能大赛-工程智能图模CAD+赛道：工程图纸矢量重建（PNG2SVG）",
       "url": "https://tianchi.aliyun.com/competition/entrance/532537",
-      "deadline": "2027-03-02T15:59:59Z",
-      "endDate": "2027-03-02",
+      "deadline": "2027-03-11T15:59:59Z",
+      "endDate": "2027-03-11",
       "signupDeadline": "2027-02-15T15:59:59Z",
       "category": "AI大模型赛",
       "awardTypes": [
@@ -45,8 +45,8 @@
       "slug": "532538",
       "title": "第二届国际工程智能大赛-工程智能图模CAD+赛道：基于CAD图纸的BIM重建（CAD2BIM）",
       "url": "https://tianchi.aliyun.com/competition/entrance/532538",
-      "deadline": "2027-03-02T15:59:59Z",
-      "endDate": "2027-03-02",
+      "deadline": "2027-03-11T15:59:59Z",
+      "endDate": "2027-03-11",
       "signupDeadline": "2027-02-15T15:59:59Z",
       "category": "AI大模型赛",
       "awardTypes": [
