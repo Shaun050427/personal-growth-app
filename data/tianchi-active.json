@@ -1,6 +1,6 @@
 {
   "source": "Tianchi official public competition listing",
-  "generatedAt": "2026-12-08T12:17:38.999173Z",
+  "generatedAt": "2026-12-09T13:28:22.120281Z",
   "timeZone": "Asia/Shanghai",
   "deadlineKind": "race_end_timestamp",
   "awardFilterVersion": 1,
@@ -79,9 +79,9 @@
       "slug": "532515",
       "title": "OpenLET 具身智能挑战赛",
       "url": "https://tianchi.aliyun.com/competition/entrance/532515",
-      "deadline": "2026-12-31T15:59:59Z",
-      "endDate": "2026-12-31",
-      "signupDeadline": "2026-12-31T15:59:59Z",
+      "deadline": "2027-05-31T15:59:59Z",
+      "endDate": "2027-05-31",
+      "signupDeadline": "2027-05-31T15:59:59Z",
       "category": "工程开发赛",
       "awardTypes": [
         "cash"
