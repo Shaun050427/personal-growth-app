@@ -1,10 +1,10 @@
 {
   "source": "Kaggle official competitions API",
-  "generatedAt": "2026-10-31T06:58:54.560209Z",
+  "generatedAt": "2026-12-22T07:31:02.610715Z",
   "timeZone": "UTC",
   "awardFilterVersion": 1,
   "checked": 23,
-  "count": 10,
+  "count": 9,
   "competitions": [
     {
       "slug": "name-that-llm",
@@ -37,80 +37,30 @@
       ]
     },
     {
-      "slug": "arc-prize-2026-arc-agi-2",
-      "title": "ARC Prize 2026 - ARC-AGI-2",
-      "url": "https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-2",
-      "deadline": "2026-11-02T23:59:00Z",
-      "category": "Featured",
-      "awardTypes": [
-        "cash"
-      ],
-      "reward": "700,000 Usd",
-      "score": 10,
-      "tags": []
-    },
-    {
-      "slug": "arc-prize-2026-arc-agi-3",
-      "title": "ARC Prize 2026 - ARC-AGI-3",
-      "url": "https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3",
-      "deadline": "2026-11-02T23:59:00Z",
-      "category": "Featured",
-      "awardTypes": [
-        "cash"
-      ],
-      "reward": "850,000 Usd",
-      "score": 10,
-      "tags": []
-    },
-    {
-      "slug": "arc-prize-2026-paper-track",
-      "title": "ARC Prize 2026 - Paper Track",
-      "url": "https://www.kaggle.com/competitions/arc-prize-2026-paper-track",
-      "deadline": "2026-11-09T23:59:00Z",
-      "category": "Featured",
-      "awardTypes": [
-        "cash"
-      ],
-      "reward": "450,000 Usd",
-      "score": 10,
-      "tags": []
-    },
-    {
-      "slug": "gemma-4-developer-agent-paper",
-      "title": "Google - The Gemma 4 Developer Agent Paper Track",
-      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent-paper",
-      "deadline": "2026-11-12T23:59:00.807000Z",
-      "category": "Featured",
-      "awardTypes": [
-        "cash"
-      ],
-      "reward": "35,000 Usd",
-      "score": 10,
-      "tags": []
-    },
-    {
-      "slug": "gemma-4-developer-agent",
-      "title": "Google - The Gemma 4 Developer Agent Competition",
-      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent",
-      "deadline": "2026-12-02T23:59:00Z",
-      "category": "Featured",
-      "awardTypes": [
-        "cash"
-      ],
-      "reward": "75,000 Usd",
-      "score": 10,
-      "tags": []
-    },
-    {
-      "slug": "enveda-CASMI26-molecule-id-mass-spectra",
-      "title": "Enveda CASMI 2026 - Molecule ID From Mass Spectra",
-      "url": "https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra",
-      "deadline": "2026-12-14T23:59:00Z",
-      "category": "Featured",
+      "slug": "petfinder-ai-fur-good",
+      "title": "PetFinder.my - AI Fur Good",
+      "url": "https://www.kaggle.com/competitions/petfinder-ai-fur-good",
+      "deadline": "2027-02-28T23:59:59Z",
+      "category": "Research",
       "awardTypes": [
         "cash"
       ],
       "reward": "50,000 Usd",
+      "score": 30,
+      "tags": [
+        "AI算法"
+      ]
+    },
+    {
+      "slug": "physical-engineerings-last-exam",
+      "title": "Google - Agent Harness on Physical-Engineering's Last Exam",
+      "url": "https://www.kaggle.com/competitions/physical-engineerings-last-exam",
+      "deadline": "2027-01-05T23:59:59Z",
+      "category": "Featured",
+      "awardTypes": [
+        "cash"
+      ],
+      "reward": "400,000 Usd",
       "score": 10,
       "tags": []
     },
@@ -124,6 +74,45 @@
         "cash"
       ],
       "reward": "100,000 Usd",
+      "score": 10,
+      "tags": []
+    },
+    {
+      "slug": "santa-2026",
+      "title": "Santa 2026 - The Elf Calculator",
+      "url": "https://www.kaggle.com/competitions/santa-2026",
+      "deadline": "2027-01-28T23:59:00Z",
+      "category": "Featured",
+      "awardTypes": [
+        "cash"
+      ],
+      "reward": "50,000 Usd",
+      "score": 10,
+      "tags": []
+    },
+    {
+      "slug": "generalist-gaming-agent",
+      "title": "Generalist Gaming Agent",
+      "url": "https://www.kaggle.com/competitions/generalist-gaming-agent",
+      "deadline": "2027-03-01T23:59:00Z",
+      "category": "Research",
+      "awardTypes": [
+        "cash"
+      ],
+      "reward": "50,000 Usd",
+      "score": 10,
+      "tags": []
+    },
+    {
+      "slug": "novartis-breastcancer",
+      "title": "Novartis - Breast Cancer Progression Prediction",
+      "url": "https://www.kaggle.com/competitions/novartis-breastcancer",
+      "deadline": "2027-03-18T23:59:00Z",
+      "category": "Featured",
+      "awardTypes": [
+        "cash"
+      ],
+      "reward": "50,000 Usd",
       "score": 10,
       "tags": []
     },
