@@ -1,29 +1,12 @@
 {
   "source": "Tianchi official public competition listing",
-  "generatedAt": "2026-12-31T08:29:27.397590Z",
+  "generatedAt": "2027-01-01T08:51:10.655915Z",
   "timeZone": "Asia/Shanghai",
   "deadlineKind": "race_end_timestamp",
   "awardFilterVersion": 1,
-  "checked": 31,
-  "count": 5,
+  "checked": 15,
+  "count": 4,
   "competitions": [
-    {
-      "slug": "532510",
-      "title": "知乎知学堂大模型挑战赛：大模型复杂表格识别与内容理解",
-      "url": "https://tianchi.aliyun.com/competition/entrance/532510",
-      "deadline": "2026-12-31T15:59:59Z",
-      "endDate": "2026-12-31",
-      "signupDeadline": "2026-12-31T15:59:59Z",
-      "category": "AI大模型赛",
-      "awardTypes": [
-        "cash"
-      ],
-      "reward": "bonus: 20000",
-      "score": 30,
-      "tags": [
-        "AI算法"
-      ]
-    },
     {
       "slug": "532537",
       "title": "第二届国际工程智能大赛-工程智能图模CAD+赛道：工程图纸矢量重建（PNG2SVG）",
